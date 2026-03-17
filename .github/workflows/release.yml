@@ -88,7 +88,7 @@ jobs:
     needs:
       - build-release-artifacts
       - publish-github-release
-    if: ${{ vars.HOMEBREW_TAP_REPOSITORY != '' && secrets.HOMEBREW_TAP_TOKEN != '' }}
+    if: ${{ vars.HOMEBREW_TAP_REPOSITORY != '' }}
 
     steps:
       - name: Check Out Repository
