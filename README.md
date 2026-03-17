@@ -36,7 +36,7 @@ swift run ios-simulator doctor
 Install from a Homebrew tap:
 
 ```bash
-brew tap your-org/tap
+brew tap vincentriemer/tap
 brew install ios-simulator
 ```
 

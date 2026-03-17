@@ -66,9 +66,24 @@ The workflow expects:
 - a repository variable named `HOMEBREW_TAP_REPOSITORY`
 - a secret named `HOMEBREW_TAP_TOKEN`
 
-`HOMEBREW_TAP_REPOSITORY` should be the tap repo in `owner/repo` form, for example `your-org/homebrew-tap`.
+`HOMEBREW_TAP_REPOSITORY` should be the tap repo in `owner/repo` form. This repository is now configured to use:
+
+```text
+vincentriemer/homebrew-tap
+```
 
 `HOMEBREW_TAP_TOKEN` needs `contents:write` access to that tap repository so the workflow can commit the updated formula.
+
+The clean setup is a fine-grained personal access token scoped to:
+
+- repository access: `vincentriemer/homebrew-tap`
+- repository permissions: `Contents: Read and write`
+
+Set it on the main repo with:
+
+```bash
+gh secret set HOMEBREW_TAP_TOKEN --repo vincentriemer/ios-simulator-cli
+```
 
 If either value is missing, the release still publishes GitHub assets and simply skips the tap update job.
 
@@ -84,8 +99,6 @@ That decision keeps two sources of truth from drifting:
 The tap repository remains the canonical place where Homebrew users install from:
 
 ```bash
-brew tap your-org/tap
+brew tap vincentriemer/tap
 brew install ios-simulator
 ```
-
-Replace `your-org/tap` with the tap you configure in `HOMEBREW_TAP_REPOSITORY`.
