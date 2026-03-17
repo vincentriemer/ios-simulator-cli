@@ -1,0 +1,8 @@
+OVERVIEW: Verify local simulator prerequisites and print remediation steps.
+
+USAGE: ios-simulator doctor [--json]
+
+OPTIONS:
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

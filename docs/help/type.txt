@@ -1,0 +1,13 @@
+OVERVIEW: Type text into the simulator.
+
+USAGE: ios-simulator type [--udid <udid>] [--json] <text>
+
+ARGUMENTS:
+  <text>                  ASCII text to input.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

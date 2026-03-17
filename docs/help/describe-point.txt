@@ -1,0 +1,14 @@
+OVERVIEW: Describe the element at a screen coordinate.
+
+USAGE: ios-simulator describe-point [--udid <udid>] [--json] <x> <y>
+
+ARGUMENTS:
+  <x>                     The x-coordinate.
+  <y>                     The y-coordinate.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

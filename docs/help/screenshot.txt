@@ -1,0 +1,16 @@
+OVERVIEW: Take a screenshot with simctl.
+
+USAGE: ios-simulator screenshot [--udid <udid>] [--json] [--type <type>] [--display <display>] [--mask <mask>] <output-path>
+
+ARGUMENTS:
+  <output-path>           Output path for the screenshot.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  --type <type>           Image format: png, tiff, bmp, gif, or jpeg.
+  --display <display>     Display to capture: internal or external.
+  --mask <mask>           Mask behavior: ignored, alpha, or black.
+  -h, --help              Show help information.
+

@@ -1,0 +1,27 @@
+OVERVIEW: CLI tools for interacting with the iOS Simulator.
+
+USAGE: ios-simulator <subcommand>
+
+OPTIONS:
+  -h, --help              Show help information.
+
+SUBCOMMANDS:
+  doctor                  Verify local simulator prerequisites and print
+                          remediation steps.
+  booted-id               Print the currently booted simulator identifier.
+  open                    Open Simulator.app.
+  describe-all            Describe accessibility information for the full
+                          screen.
+  tap                     Tap on the simulator screen.
+  type                    Type text into the simulator.
+  swipe                   Swipe across the simulator screen.
+  describe-point          Describe the element at a screen coordinate.
+  view                    Capture a compressed view image and return its file
+                          path.
+  screenshot              Take a screenshot with simctl.
+  record-video            Start recording a simulator screen capture.
+  stop-recording          Stop the active recording started by record-video.
+  install-app             Install an .app or .ipa on the simulator.
+  launch-app              Launch an installed app by bundle identifier.
+
+  See 'ios-simulator help <subcommand>' for detailed help.

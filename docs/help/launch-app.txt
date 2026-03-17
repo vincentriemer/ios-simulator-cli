@@ -1,0 +1,14 @@
+OVERVIEW: Launch an installed app by bundle identifier.
+
+USAGE: ios-simulator launch-app [--udid <udid>] [--json] [--terminate-running] <bundle-identifier>
+
+ARGUMENTS:
+  <bundle-identifier>     The bundle identifier to launch.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  --terminate-running     Terminate the app first if it is already running.
+  -h, --help              Show help information.
+

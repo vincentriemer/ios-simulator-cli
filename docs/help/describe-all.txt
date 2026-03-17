@@ -1,0 +1,10 @@
+OVERVIEW: Describe accessibility information for the full screen.
+
+USAGE: ios-simulator describe-all [--udid <udid>] [--json]
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

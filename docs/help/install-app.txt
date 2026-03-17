@@ -1,0 +1,13 @@
+OVERVIEW: Install an .app or .ipa on the simulator.
+
+USAGE: ios-simulator install-app [--udid <udid>] [--json] <app-path>
+
+ARGUMENTS:
+  <app-path>              Path to the .app or .ipa.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

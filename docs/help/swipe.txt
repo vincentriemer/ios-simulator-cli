@@ -1,0 +1,18 @@
+OVERVIEW: Swipe across the simulator screen.
+
+USAGE: ios-simulator swipe [--udid <udid>] [--json] [--duration <duration>] [--delta <delta>] <x-start> <y-start> <x-end> <y-end>
+
+ARGUMENTS:
+  <x-start>               The start x-coordinate.
+  <y-start>               The start y-coordinate.
+  <x-end>                 The end x-coordinate.
+  <y-end>                 The end y-coordinate.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  --duration <duration>   Swipe duration in seconds.
+  --delta <delta>         Distance in pixels between touch points.
+  -h, --help              Show help information.
+

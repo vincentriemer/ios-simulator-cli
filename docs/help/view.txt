@@ -1,0 +1,12 @@
+OVERVIEW: Capture a compressed view image and return its file path.
+
+USAGE: ios-simulator view [--udid <udid>] [--json] [--output-path <output-path>]
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  --output-path <output-path>
+                          Optional output path for the compressed JPEG.
+  -h, --help              Show help information.
+

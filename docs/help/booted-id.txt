@@ -1,0 +1,8 @@
+OVERVIEW: Print the currently booted simulator identifier.
+
+USAGE: ios-simulator booted-id [--json]
+
+OPTIONS:
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

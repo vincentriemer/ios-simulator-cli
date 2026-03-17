@@ -1,0 +1,15 @@
+OVERVIEW: Tap on the simulator screen.
+
+USAGE: ios-simulator tap [--udid <udid>] [--json] [--duration <duration>] <x> <y>
+
+ARGUMENTS:
+  <x>                     The x-coordinate.
+  <y>                     The y-coordinate.
+
+OPTIONS:
+  --udid <udid>           Simulator UDID. Defaults to the currently booted
+                          simulator.
+  --json                  Emit machine-readable JSON output.
+  --duration <duration>   Optional press duration in seconds.
+  -h, --help              Show help information.
+

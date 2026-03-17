@@ -1,0 +1,8 @@
+OVERVIEW: Open Simulator.app.
+
+USAGE: ios-simulator open [--json]
+
+OPTIONS:
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+

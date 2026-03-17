@@ -1,0 +1,8 @@
+OVERVIEW: Stop the active recording started by record-video.
+
+USAGE: ios-simulator stop-recording [--json]
+
+OPTIONS:
+  --json                  Emit machine-readable JSON output.
+  -h, --help              Show help information.
+
