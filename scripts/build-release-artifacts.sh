@@ -12,11 +12,12 @@ if [[ -z "$RELEASE_TAG" ]]; then
   exit 1
 fi
 
-case "$(uname -m)" in
-  arm64) ARCH="arm64" ;;
-  x86_64) ARCH="x86_64" ;;
+ARCH="${BUILD_ARCH:-$(uname -m)}"
+
+case "$ARCH" in
+  arm64|x86_64) ;;
   *)
-    echo "Unsupported architecture: $(uname -m)" >&2
+    echo "Unsupported architecture: $ARCH" >&2
     exit 1
     ;;
 esac
@@ -29,7 +30,7 @@ CHECKSUM_PATH="${ARCHIVE_PATH}.sha256"
 rm -rf "$STAGE_DIR"
 mkdir -p "$STAGE_DIR/bin" "$OUTPUT_DIR"
 
-swift build -c release --product ios-simulator
+swift build -c release --arch "$ARCH" --product ios-simulator
 
 cp "$ROOT_DIR/.build/release/ios-simulator" "$STAGE_DIR/bin/ios-simulator"
 cp "$ROOT_DIR/README.md" "$STAGE_DIR/README.md"
