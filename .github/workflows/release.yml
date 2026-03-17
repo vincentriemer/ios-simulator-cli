@@ -154,13 +154,14 @@ jobs:
           cp "${{ steps.formula.outputs.formula_path }}" "homebrew-tap/Formula/ios-simulator.rb"
           cd homebrew-tap
 
-          if git diff --quiet -- Formula/ios-simulator.rb; then
+          git add Formula/ios-simulator.rb
+
+          if git diff --cached --quiet -- Formula/ios-simulator.rb; then
             echo "Formula already matches this release."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Formula/ios-simulator.rb
           git commit -m "Update ios-simulator to ${{ steps.release.outputs.release_tag }}"
           git push
