@@ -33,7 +33,16 @@ swift run ios-simulator doctor
 
 ## Installation
 
-Build the CLI with SwiftPM:
+Install from a Homebrew tap:
+
+```bash
+brew tap your-org/tap
+brew install ios-simulator
+```
+
+Or download a release archive from GitHub Releases, unpack it, and move `bin/ios-simulator` onto your `PATH`.
+
+For local development, build the CLI with SwiftPM:
 
 ```bash
 swift build
@@ -46,6 +55,8 @@ swift run ios-simulator --help
 ```
 
 The built binary will also be available at `.build/debug/ios-simulator`.
+
+Maintainer-facing release details live in [docs/releasing.md](/Users/vincentriemer/Workspace/ios-simulator-cli/docs/releasing.md).
 
 ## Commands
 
@@ -171,6 +182,19 @@ Or use the helper script:
 ```bash
 ./scripts/run-smoke-tests.sh
 ```
+
+## Releases
+
+Tagged releases are packaged and published by GitHub Actions. The release workflow builds macOS archives, attaches checksums, and can update a separate Homebrew tap repo if it has the required token and repository configuration.
+
+To cut a release:
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+The workflow implementation and tap configuration details are documented in [docs/releasing.md](/Users/vincentriemer/Workspace/ios-simulator-cli/docs/releasing.md).
 
 ## Help Snapshots
 

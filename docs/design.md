@@ -82,3 +82,15 @@ The app is intentionally small:
 - a swipe gesture that changes visible state
 
 This keeps the smoke test focused on CLI correctness rather than app complexity.
+
+## Release Packaging and Homebrew
+
+Distribution is handled as release archives plus a Homebrew tap update instead of shipping the formula from this repository directly.
+
+That split is intentional:
+
+- GitHub Releases are the source of truth for versioned binaries and checksums.
+- The tap repository is the source of truth for Homebrew installation.
+- A generated formula avoids hand-editing URLs and checksum drift on every release.
+
+The local scripts in [scripts/build-release-artifacts.sh](/Users/vincentriemer/Workspace/ios-simulator-cli/scripts/build-release-artifacts.sh) and [scripts/render-homebrew-formula.sh](/Users/vincentriemer/Workspace/ios-simulator-cli/scripts/render-homebrew-formula.sh) encapsulate the release mechanics so the GitHub Actions workflow is orchestration rather than business logic.
